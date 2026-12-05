@@ -9,11 +9,15 @@ You can choose what to update:
 
 A number or a name (for example 2 or llama3.1:8b) updates that one model. You can leave off :latest.
 
+
 a updates every model, after asking you to confirm.
+
 
 r reloads the list.
 
+
 q quits, and so do Ctrl‑C and Ctrl‑D.
+
 
 Each update runs ollama pull, which is how Ollama upgrades a model. Afterwards the script compares the model's ID before and after, so it tells you whether the model was updated or was already up to date.
 
